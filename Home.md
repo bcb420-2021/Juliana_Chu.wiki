@@ -1,5 +1,9 @@
 Welcome to the Juliana_Chu wiki!
-_TOC_
 
-# Journal
-[Journal 1](https://github.com/bcb420-2021/Juliana_Chu/wiki/Journal-1)
+__TOC__
+= Student Wiki =
+
+This repository wiki will be the main location for wiki updates by students in the course bcb420.
+
+'''Please submit an issue on this repository with your github name for access to course materials here'''
+
