@@ -1,0 +1,27 @@
+__TOC__
+
+== Objectives ==
+1. Submit an issue at BCB420 home page
+
+2. Get started in docker
+
+Time estimated: 2 h; taken 5 h; date started: 2021-01-15; date completed: 2021-01-15
+
+== Process ==
+1. Submitted an issue at BCB420 home page
+
+2. Added my wiki and repo URL in wiki, using Rstudio
+
+3. Downloaded Docker from the website
+
+4. Run the code to install the images 
+`docker run -e PASSWORD=changeit --rm \
+  -v ${PWD}:/home/rstudio/projects -p 8787:8787 \
+  risserlin/bcb420-base-image:winter2021`
+
+== Conclusion ==
+* Editing wiki was difficult, it have variety of ways to edit the text.
+
+* Downloading Docker was not hard, however learning the concept behind was hard. Docker is good for data saving and group works, which can easily revise if have mistakenly delete something.
+
+
