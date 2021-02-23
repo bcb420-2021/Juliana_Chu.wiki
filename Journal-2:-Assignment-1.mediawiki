@@ -1,0 +1,8 @@
+__TOC__
+
+== Objectives ==
+1. Pick a GEO data set, and clean, normalize and intepret it.
+
+Time estimated: 10 h; taken 5 h; date started: 2021-02-21; date completed: 2021-02-23
+
+== Process ==
