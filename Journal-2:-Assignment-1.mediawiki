@@ -6,3 +6,8 @@ __TOC__
 Time estimated: 10 h; taken 5 h; date started: 2021-02-21; date completed: 2021-02-23
 
 == Process ==
+
+Chose the Data set, first tried to use R packages, however, when narrowing down to the disease, cannot find the ones I was interested. So, I searched directly on the Geo search, and find the data set I was interested. Recorded on BCB420 student wiki.
+
+
+
