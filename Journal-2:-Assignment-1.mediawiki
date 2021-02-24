@@ -3,11 +3,36 @@ __TOC__
 == Objectives ==
 1. Pick a GEO data set, and clean, normalize and intepret it.
 
-Time estimated: 10 h; taken 5 h; date started: 2021-02-21; date completed: 2021-02-23
+Time estimated: 10 h; taken 15 h; date started: 2021-02-21; date completed: 2021-02-23
 
 == Process ==
 
-*Chose the Data set, first tried to use R packages, however, when narrowing down to the disease, cannot find the ones I was interested. So, I searched directly on the Geo search, and find the data set I was interested which is GSE122002. Recorded on BCB420 student wiki.
+* Chose the Data set, first tried to use R packages, however, when narrowing down to the disease, cannot find the ones I was interested. So, I searched directly on the Geo search, and find the data set I was interested which is GSE122002. Recorded on BCB420 student wiki.
+* However, the previous dataset only have raw data files, then I choose GSE135339 as the new data set."Enhancer RNAs Mediate Estrogen-Induced Decommissioning of Selective Enhancers by Recruiting ERα and Its Cofactor".
+* Read the article understand the details of experiment, and how is the data generated.
+* Explore the data, and understand the data
+* Remove any NA and incorrect values  for gene name, then check the format of the gene ids and convert them to HUGO symbols
+* Remove the outliers in the data set by using the edgeR package
+* Normalize the data using the TMM edgeR method
+* Generate  pre-normalization and post-normalization line plotting graphs and density graphs
+* Lastly, interpret and document the data set
+
+==Result ==
+
+* Learned how to map, clean, normalize and interpret a data set
+* Learned helper packages that help me to generate my assignment.
+* Learned how to process RNA sequencing.
+
+== Conclusion ==
+Looking forward for explore more about the data set.
+
+==Reference==
+
+Mei,Y.,Ji H. L.,Zhao, Z.,Wenbo L.,Michael, G.et al.Enhancer RNAs Mediate Estrogen-Induced Decommissioning of Selective Enhancers by Recruiting ERα and Its Cofactor.The Author(s)(2020)https://www.cell.com/action/showPdf?pii=S2211-1247%2820%2930784-1
+
+HUGO Gene Nomenclature Committee (Links to an external site.) - the authoritative information source for gene symbols. Includes search functions for synonyms. aliases and other information, as well as downloadable data.
+
+
 
 
 
