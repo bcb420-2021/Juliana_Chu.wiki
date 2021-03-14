@@ -1,8 +1,8 @@
---TOC--
+
 
 == Objectives ==
 
- 1.Find an annotation data set (excluding GO and Reactome which I have outlined below as an example) for human genes - any data set that adds functional, process, location, disease status ... to a set of genes.
+1.Find an annotation data set (excluding GO and Reactome which I have outlined below as an example) for human genes - any data set that adds functional, process, location, disease status ... to a set of genes.
 
 Time estimated: 30 min ; taken 1 h; date started: 2021-03-13; date completed: 2021-03-13
 
