@@ -7,5 +7,3 @@ Time estimated: 5 hr Actual time: 3 days ; Date started: 2020-03-14; completed 2
 == Progress ==
 
 Differential Gene Expression
-
-*
