@@ -23,4 +23,8 @@ Answer all the questions, and citations.
 
 == Conclusion ==
 
+* The results mostly fit to the publication
+* Learned how to generate p-values graphs, and do compression between
+* Learned how to produce MA plots and MDS graphs
+* Learned how to use G:Profiler to run thresholded over-representation analysis
 
