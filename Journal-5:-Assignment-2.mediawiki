@@ -1,0 +1,26 @@
+== Objective ==
+Write a R Notebook that take the normalized expression data that was created in Assignment #1 and rank your genes according to differential expression. Once your list is ranked you will perform thresholded over-representation analysis to highlight dominant themes in your top set of genes.
+
+== Time Edtimated ==
+Time estimated: 5 hr Actual time: 3 days ; Date started: 2020-03-14; completed 2020-03-18:
+
+== Progress ==
+
+Differential Gene Expression:
+* reload data from previous assignment
+* build Heapmap from the data
+* use EdgeR and Limma package to calculate p-values, adjust the data from the p-values
+* generate MDS plots for comparing the data sets
+* to generate MA graphs for each comparison 
+* build Heapmap for top hits using p-values
+
+Thresholded over-representation analysis
+* I choose G:profiler to run a thresholded gene set enrichment analysis
+* choose Benjamini-Hochberg FDR as method, and choose data sources: GO: Biological Process, KEGG, Reactome and WikiPathways
+* save the images
+
+Answer all the questions, and citations.
+
+== Conclusion ==
+
+
