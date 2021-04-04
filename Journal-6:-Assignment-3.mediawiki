@@ -7,6 +7,9 @@ Time estimated: 10 hr Actual time:  ; Date started: 2020-04-02; completed 2020-0
 == Progress ==
 
 Non-thresholded Gene set Enrichment Analysis
+* Need to download GSEA, and want to run it in R
+* make txt files into rnk files, revised Assignment 2
+*
 
 Visualize your Gene set Enrichment Analysis in Cytoscape
 *
