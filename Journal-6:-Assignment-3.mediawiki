@@ -2,20 +2,29 @@
 Write a R Notebook that take the normalized expression data that was created in Assignment #1 and rank your genes according to differential expression. Once your list is ranked you will perform thresholded over-representation analysis to highlight dominant themes in your top set of genes.
 
 == Time Edtimated ==
-Time estimated: 10 hr Actual time:  ; Date started: 2020-04-02; completed 2020-04:
+Time estimated: 10 hr Actual time: 15hr ; Date started: 2020-04-02; completed 2020-04-06:
 
 == Progress ==
 
 Non-thresholded Gene set Enrichment Analysis
 * Need to download GSEA, and want to run it in R
 * make txt files into rnk files, revised Assignment 2
-*
+* Used the same .gmt file as in GSEA homework: http://download.baderlab.org/EM_Genesets/. With parameters : Min-size 15, max-size 200, no-collapse, 1000 permutations, weighted enrichment statistic.
 
 Visualize your Gene set Enrichment Analysis in Cytoscape
-*
+* Installed Cytoscape , then installed EnrichmentMap and Autoannotation on Cytoscape.
+* Ran EnrichmentMap on my positive and negative reports .tsv files generated from GSEA in previous part. Analysis Type is GSEA. FDR q-value cutoff is 0.1 (default).
+* Annotated cluster themes with AutoAnnotate.
+* Need to rearrange the cluster to look neat.
+
+Post analysis
+* Look for estradiol in MSigDB, found there are gene set for associated with estradiol with down-regulation in breast cancer.
+* Download the geneses, and load into Cytoscape enrichmapb with previous data.
+* Capture the overlap gene set.
 
 Answer all the questions, and citations.
 
 == Conclusion ==
 
-
+* GSEA and g:Profiler return non-trivially different results, but GSEA resolution is much higher 
+* GSEA needs a lot of file formatting, but g:Profiler does not.
