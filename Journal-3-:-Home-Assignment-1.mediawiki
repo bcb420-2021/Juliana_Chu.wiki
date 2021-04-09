@@ -1,0 +1,32 @@
+
+
+== Objectives ==
+
+1.Find an annotation data set (excluding GO and Reactome which I have outlined below as an example) for human genes - any data set that adds functional, process, location, disease status ... to a set of genes.
+
+Time estimated: 30 min ; taken 1 h; date started: 2021-03-13; date completed: 2021-03-13
+
+== Process ==
+
+1. Searched on Google dataset, found a R package that includes an annotation dataset.
+
+== Result ==
+
+https://cancer.sanger.ac.uk/cosmic
+1. What sort of data is it? What sort of information does it offer us?
+COSMIC (the Catalogue of Somatic Mutations in Cancer) is world's largest data set of somatic mutations in human cancer.
+
+2. When and where was it published? Was it published?
+COSMIC was first published in The Cosmic (Catalogue of Somatic Mutations in Cancer) database and website (Bamford et al) on the British Journal of Cancer in 2004. The latest publication, COSMIC: the Catalogue of Somatic Mutations in Cancer (Tate et al) was published in 2018 on Nucleic Acids Research.
+
+3. Is this annotation set updated regularly or is it a static source?
+This dataset is updated regularly, the most current update is v92, by August 29,2020. 
+
+4. Where can I find this data? (link to the download web address or ftp site or publication where it can be found)
+The data can be download [here](https://cancer.sanger.ac.uk/cosmic/download).However, it needs an account to download for licensing. 
+
+5. How is the data formatted and released? Does it exist in some sort of standard file format?
+The data is formatted in tables and data frames and released as text files. Most data files are in csv or tsv file, and they also have CDS sequences in FASTA file. 
+
+6. What identifiers are associated with these annotations?
+For COSMIC, it uses  HGNC symbols, also, each gene entry page contains other identifiers such as Ensemble Gene IDs, UniProt, NCBI Entrez, Atlas, UCSC, etc.
