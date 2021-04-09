@@ -7,37 +7,39 @@ Time estimated: 1 h ; taken 1 h; date started: 2021-03-08; date completed: 2021-
 == Process ==
 
 1. Run the Query using genelist.txt
+
 2. Setup g:profile parameters: data sources as Reactome, Go biologoical process, and Wiki pathways. 
 
 == Result ==
 
-Use this list of genes:genelist.txt as your query set and run a g:profiler enrichment analysis with the following parameters:
-
-Data sources : Reactome, Go biologoical process, and Wiki pathways
-Multiple hypothesis testing - Benjamini hochberg
-Answer the questions below:
 1. What is the top term returned in each data source?
+
 The top term returned in Go:biologoical process is Immune response(GO:0006955)
 The top term returned in Reactome is Immune System (REAC:R-HSA-168256)
 The top term returned in WikiPathways is Allograft Rejection(WP:WP3945)
 
 2. How many genes are in each of the above genesets returned? (hint, in the Detailed results tab of g:profiler results if you click on the arrows next to the stats heading you will be able to see the number of genes in a term, number of genes in your query and number of genes in your query that are also in your term)
+
 For Go:biologoical process's Immune response is 2286
 For Reactome's Immune response is 2146
 For WikiPathways' Allograft Rejection is 61
 
 3. How many genes from our query are found in the above genesets?
+
 For Go:biologoical process's Immune response is 280
 For Reactome's Immune response is 217
 For WikiPathways' Allograft Rejection is 33
 
 4. Change g:profiler settings so that you limit the size of the returned genesets. Make sure the returned genesets are between 5 and 200 genes in size. Did that change the results?
+
 Yes, the results changed for Reactome and GO biological process. For GO biological process, the top become "cellular response to interferon-gamma"(ID GO:0034341), and for Reactome the top is "Immunoregulatory interactions between a Lymphoid and a non-Lymphoid cell"(ID REAC:R-HSA-198933). The WikiPathway remain unchanged. 
 
 5. Which of the 4 ovarian cancer expression subtypes do you think this list represents?
+
 Based on the result, the genes are mostly immune-related. Thus, this list represents the immunoreactive subtypes. 
 
 Bonus: The top gene returned for this comparison is TFEC (ensembl gene id:ENSG00000105967). Is it found annotated in any of the pathways returned by g:profiler for our query? What terms is it associated with in g:profiler?
+
 Yes, it's associated with the terms "response to stimulus","response to stress","cellular response to stimulus","positive regulation of biological process", "positive regulation of cellular process", "negative regulation of biological process", "negative regulation of cellular process", "positive regulation of metabolic process", "positive regulation of macromolecule metabolic process", "biological regulation", "negative regulation of metabolic process", "positive regulation of gene expression", "regulation of biological process", "regulation of cellular process", and "regulation of gene expression".
 
 == Conclusion ==
