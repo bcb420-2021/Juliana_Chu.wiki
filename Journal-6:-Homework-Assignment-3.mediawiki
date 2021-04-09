@@ -22,7 +22,7 @@ Set the max size as 200, it removes large pathways that obtain less significant 
 Mesenchymal sub type:
 
 i. What is its pvalue, ES, NES and FDR associated with it.
-    The top gene set for the Mesenchymal sub-type is HALLMARK_EPITHELIAL_MESENCHYMAL_TRANSITION%MSIGDB_C2%HALLMARK_EPITHELIAL_MESENCHYMAL_TRANSITION. Its P-value is 0.000, ES is 0.865, NES is 2.616 and FDR is 0.000
+The top gene set for the Mesenchymal sub-type is HALLMARK_EPITHELIAL_MESENCHYMAL_TRANSITION%MSIGDB_C2%HALLMARK_EPITHELIAL_MESENCHYMAL_TRANSITION. Its P-value is 0.000, ES is 0.865, NES is 2.616 and FDR is 0.000
 
 ii. How many genes in its leading edge?
 Size of leading edge is 145.
