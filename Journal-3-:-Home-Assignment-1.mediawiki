@@ -23,7 +23,7 @@ COSMIC was first published in The Cosmic (Catalogue of Somatic Mutations in Canc
 This dataset is updated regularly, the most current update is v92, by August 29,2020. 
 
 4. Where can I find this data? (link to the download web address or ftp site or publication where it can be found)
-The data can be download here [https://cancer.sanger.ac.uk/cosmic/download].However, it needs an account to download for licensing. 
+The data can be download [https://cancer.sanger.ac.uk/cosmic/download here].However, it needs an account to download for licensing. 
 
 5. How is the data formatted and released? Does it exist in some sort of standard file format?
 The data is formatted in tables and data frames and released as text files. Most data files are in csv or tsv file, and they also have CDS sequences in FASTA file. 
