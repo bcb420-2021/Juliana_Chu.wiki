@@ -18,26 +18,27 @@ Time estimated: 1 h ; taken 1 h; date started: 2021-03-22; date completed: 2021-
 Set the max size as 200, it removes large pathways that obtain less significant interpretations, and inefficient computations, and also because GSEA is unable to normalize extremely large datasets. For min size as 15, it removes tiny pathways and noisy data which are less significant to cellular function, to avoid GSEA normalizing extremely small datasets. Set gene set permutation to 1000, this will stabilize  estimation.
 
 2. What is the top gene set returned for the Mesenchymal sub type? What is the top gene set returned for the Immunoreactive subtype? For each of the genesets answer the below questions:
+
 Mesenchymal sub type:
 
- i. What is its pvalue, ES, NES and FDR associated with it.
+i. What is its pvalue, ES, NES and FDR associated with it.
     The top gene set for the Mesenchymal sub-type is HALLMARK_EPITHELIAL_MESENCHYMAL_TRANSITION%MSIGDB_C2%HALLMARK_EPITHELIAL_MESENCHYMAL_TRANSITION. Its P-value is 0.000, ES is 0.865, NES is 2.616 and FDR is 0.000
 
- ii. How many genes in its leading edge?
-    Size of leading edge is 145.
+ii. How many genes in its leading edge?
+Size of leading edge is 145.
 
- iii. What is the top gene associated with this geneset.
-    Top gene associated with this geneses is FBN1.
+iii. What is the top gene associated with this geneset.
+Top gene associated with this geneses is FBN1.
 
- Immunoreactive subtype
+Immunoreactive subtype
 i. What is its pvalue, ES, NES and FDR associated with it.
-    The top gene set for the Immunoreactive subtype is HALLMARK_INTERFERON_ALPHA_RESPONSE%MSIGDB_C2%HALLMARK_INTERFERON_ALPHA_RESPONSE. Its P-value is 0.000, ES is -0.86, NES is -2.93 and FDR is 0.000
+The top gene set for the Immunoreactive subtype is HALLMARK_INTERFERON_ALPHA_RESPONSE%MSIGDB_C2%HALLMARK_INTERFERON_ALPHA_RESPONSE. Its P-value is 0.000, ES is -0.86, NES is -2.93 and FDR is 0.000
 
- ii. How many genes in its leading edge?
-    Size of leading edge is 79.
+ii. How many genes in its leading edge?
+Size of leading edge is 79.
 
- iii. What is the top gene associated with this geneset.
-    Top gene associated with this geneses is GBP4.
+iii. What is the top gene associated with this geneset.
+Top gene associated with this geneses is GBP4.
 
 == Conclusion ==
 * GSEA provides a quick and simple interface to perform non-thresholded gene set.
